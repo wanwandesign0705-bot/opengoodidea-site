@@ -1,6 +1,6 @@
 {
   // open good idea のホームページ。public/ の中身をそのまま配信する
-  "name": "opengoodidea",
+  "name": "opengoodidea0220",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./public"
