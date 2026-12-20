@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" class="nojs">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -39,6 +39,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .nav a{text-decoration:none;opacity:.85;padding:10px 0}.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:600px){.nav{margin-inline-start:0;width:100%;gap:0 16px}}
 </style>
+<div class="progress" aria-hidden="true"></div>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="open good idea トップへ">
@@ -69,9 +70,9 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <section class="band hero" id="top">
   <div class="wrap">
     <div>
-      <h1>「めんどくさい」を<br>見つけては、<br>「ラク」に変えてしまう<br>制作所です<span class="dot">。</span></h1>
-      <p>open good idea がつくるのは、仕事や暮らしをちょっと便利にするアプリやテンプレート、それに息抜きに遊べるゲームまで。思いついたら、とりあえず作ってみます。</p>
-      <div class="cta">
+      <h1><span class="ln" style="--i:0">「めんどくさい」を</span><br><span class="ln" style="--i:1">見つけては、</span><br><span class="ln" style="--i:2">「ラク」に変えてしまう</span><br><span class="ln" style="--i:3">制作所です<span class="dot">。</span></span></h1>
+      <p class="intro">open good idea がつくるのは、仕事や暮らしをちょっと便利にするアプリやテンプレート、それに息抜きに遊べるゲームまで。思いついたら、とりあえず作ってみます。</p>
+      <div class="cta intro2">
         <a class="btn y" href="#works">つくったものを見る</a>
       </div>
     </div>
@@ -83,37 +84,38 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
       </defs>
       <ellipse cx="260" cy="420" rx="230" ry="18" fill="#0f1a33" opacity=".6"/>
       <!-- 中央のロゴタイル -->
-      <g filter="url(#sh)"><rect x="150" y="70" width="230" height="230" rx="44" fill="url(#tile)"/><rect x="150" y="70" width="230" height="230" rx="44" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/></g>
+      <g class="px" data-y="-0.06"><g filter="url(#sh)"><rect x="150" y="70" width="230" height="230" rx="44" fill="url(#tile)"/><rect x="150" y="70" width="230" height="230" rx="44" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/></g>
       <circle class="glow" cx="331" cy="112" r="58" fill="url(#g1)"/>
       <g fill="none" stroke="#fff" stroke-width="17" stroke-linecap="round">
         <circle cx="203" cy="198" r="26"/><circle cx="268" cy="198" r="26"/>
         <path d="M294 174v52a28 28 0 0 1-28 28h-10"/><path d="M331 176v48"/>
       </g>
       <circle cx="331" cy="128" r="14" fill="#f6c744"/>
+      </g>
       <!-- シフト表 -->
-      <g filter="url(#sh)" transform="translate(14 220) rotate(-6)">
+      <g class="px" data-y="0.22" data-r="-6"><g filter="url(#sh)" transform="translate(14 220) rotate(-6)">
         <rect width="190" height="140" rx="16" fill="#fff"/>
         <rect x="16" y="16" width="70" height="10" rx="5" fill="#1c2b4a"/>
         <g fill="#e8ecf4">
           <rect x="16" y="40" width="158" height="18" rx="5"/><rect x="16" y="66" width="158" height="18" rx="5"/><rect x="16" y="92" width="158" height="18" rx="5"/>
         </g>
         <rect x="40" y="40" width="64" height="18" rx="5" fill="#f6c744"/><rect x="88" y="66" width="70" height="18" rx="5" fill="#5b7bd5"/><rect x="24" y="92" width="52" height="18" rx="5" fill="#7cc6a4"/><rect x="110" y="92" width="44" height="18" rx="5" fill="#f6c744"/>
-      </g>
+      </g></g>
       <!-- カレンダー -->
-      <g filter="url(#sh)" transform="translate(372 30) rotate(7)">
+      <g class="px" data-y="-0.18" data-r="8"><g filter="url(#sh)" transform="translate(372 30) rotate(7)">
         <rect width="132" height="150" rx="14" fill="#fff"/>
         <rect width="132" height="34" rx="14" fill="#f6c744"/><rect y="20" width="132" height="14" fill="#f6c744"/>
         <text x="66" y="25" text-anchor="middle" font-family="M PLUS Rounded 1c,sans-serif" font-weight="800" font-size="17" fill="#1c2b4a">2027</text>
         <g fill="#cfd6e6"><circle cx="22" cy="56" r="5"/><circle cx="44" cy="56" r="5"/><circle cx="66" cy="56" r="5"/><circle cx="88" cy="56" r="5"/><circle cx="110" cy="56" r="5"/><circle cx="22" cy="80" r="5"/><circle cx="44" cy="80" r="5"/><circle cx="88" cy="80" r="5"/><circle cx="110" cy="80" r="5"/><circle cx="22" cy="104" r="5"/><circle cx="44" cy="104" r="5"/><circle cx="66" cy="104" r="5"/><circle cx="88" cy="104" r="5"/><circle cx="110" cy="104" r="5"/><circle cx="22" cy="128" r="5"/><circle cx="44" cy="128" r="5"/><circle cx="66" cy="128" r="5"/></g>
         <circle cx="66" cy="80" r="9" fill="#1c2b4a"/>
-      </g>
+      </g></g>
       <!-- 家計簿 -->
-      <g filter="url(#sh)" transform="translate(330 280) rotate(-4)">
+      <g class="px" data-y="0.3" data-r="5"><g filter="url(#sh)" transform="translate(330 280) rotate(-4)">
         <rect width="170" height="118" rx="14" fill="#fff"/>
         <rect x="16" y="16" width="60" height="10" rx="5" fill="#1c2b4a"/>
         <g fill="#5b7bd5"><rect x="22" y="62" width="18" height="38" rx="4"/><rect x="50" y="46" width="18" height="54" rx="4"/><rect x="78" y="70" width="18" height="30" rx="4"/><rect x="106" y="54" width="18" height="46" rx="4"/></g>
         <rect x="134" y="38" width="18" height="62" rx="4" fill="#f6c744"/>
-      </g>
+      </g></g>
     </svg>
   </div>
 </section>
@@ -138,7 +140,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
     <h2>つくったもの</h2>
     <p class="lead">お店で働く人向けのアプリと、BOOTHで販売している商品。入口を2つに分けています。</p>
     <div class="doors">
-      <div class="door">
+      <div class="rv door">
         <p class="who">お店・職場の方へ</p>
         <h3>シフト作りを、毎月ラクに</h3>
         <div class="item">
@@ -149,7 +151,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
           </div>
         </div>
       </div>
-      <div class="door">
+      <div class="rv door">
         <p class="who">個人の方へ</p>
         <h3>BOOTHで販売中の商品</h3>
         <div class="item">
@@ -185,7 +187,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
     <h2>BOOTHの商品</h2>
     <p class="lead">毎日の暮らしで使えるテンプレートから、配信や遊びで使える素材まで。BOOTHで販売しています。</p>
     <div class="sgrid">
-      <div class="group">
+      <div class="rv group">
         <p class="who">個人の方へ</p>
         <h3>手帳と家計簿のテンプレート</h3>
         <div class="pick">
@@ -209,7 +211,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
           <a href="https://open-good-idea.booth.pm/items/9349343" rel="noopener">BOOTHで見る</a>
         </div>
       </div>
-      <div class="group">
+      <div class="rv group">
         <p class="who">VTuber・配信者の方へ</p>
         <h3>配信をもっと楽しく</h3>
         <div class="pick">
@@ -233,7 +235,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
           <a href="https://open-good-idea.booth.pm/items/9358174" rel="noopener">BOOTHで見る</a>
         </div>
       </div>
-      <div class="group">
+      <div class="rv group">
         <p class="who">TRPGで遊ぶ方へ</p>
         <h3>ココフォリア用の素材</h3>
         <div class="pick">
@@ -253,7 +255,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
           </ul>
         </div>
       </div>
-      <div class="group">
+      <div class="rv group">
         <p class="who">VRChatで遊ぶ方へ</p>
         <h3>改変の買い物を整理</h3>
         <div class="pick">
@@ -280,9 +282,9 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
     <h2>無料ツール</h2>
     <p class="lead">登録なしで、ブラウザですぐ使える道具を順番に公開していきます。</p>
     <div class="tgrid">
-      <div class="tool"><span class="soon">近日公開</span><h3>扶養の壁チェッカー</h3><p>時給と勤務時間を入れるだけで、年収の見込みと、近づいている壁が分かります。</p></div>
-      <div class="tool"><span class="soon">近日公開</span><h3>シフト表テンプレート</h3><p>そのまま印刷して使える、1か月分のシフト表。Excel版とPDF版。</p></div>
-      <div class="tool"><span class="soon">近日公開</span><h3>有給管理簿テンプレート</h3><p>年5日の取得義務に対応。付与日と取得日を入れると、残りの日数が分かります。</p></div>
+      <div class="rv tool"><span class="soon">近日公開</span><h3>扶養の壁チェッカー</h3><p>時給と勤務時間を入れるだけで、年収の見込みと、近づいている壁が分かります。</p></div>
+      <div class="rv tool"><span class="soon">近日公開</span><h3>シフト表テンプレート</h3><p>そのまま印刷して使える、1か月分のシフト表。Excel版とPDF版。</p></div>
+      <div class="rv tool"><span class="soon">近日公開</span><h3>有給管理簿テンプレート</h3><p>年5日の取得義務に対応。付与日と取得日を入れると、残りの日数が分かります。</p></div>
     </div>
   </div>
 </section>
@@ -296,7 +298,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <section class="band" id="news">
   <div class="wrap">
     <h2>お知らせ</h2>
-    <ul class="news">
+    <ul class="news tl">
       <li><time datetime="2026-12">2026.12</time><span>ココフォリア用のアイコン・ラベル素材と、動くAPNG演出素材5種を発売しました。</span></li>
       <li><time datetime="2026-12">2026.12</time><span>VTuber・配信者向けの配信画面セット3種と配信スケジュール作成ツール、VRChat改変アイテム管理シートを発売しました。</span></li>
       <li><time datetime="2026-12">2026.12</time><span>2027年 家計簿シートと、副業の確定申告準備シートを発売しました。</span></li>
@@ -316,10 +318,10 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 </style>
 <section class="band about" id="about">
   <div class="wrap">
-    <p class="name"><span>o</span>pen <span>g</span>ood <span>i</span>dea</p>
+    <p class="name"><span style="--i:0">o</span>pen <span style="--i:1">g</span>ood <span style="--i:2">i</span>dea</p>
     <div>
-      <p>思いついた<b>いいアイデア</b>を、自分の中にしまっておかずに、使える道具にして<b>ひらいて</b>届ける。そんな気持ちで名付けました。</p>
-      <p>ロゴの i の点は、アイデアがひらめいた瞬間の電球です。</p>
+      <p><span class="hl">思いついた<b>いいアイデア</b>を、自分の中にしまっておかずに、使える道具にして<b>ひらいて</b>届ける。そんな気持ちで名付けました。</span></p>
+      <p><span class="hl">ロゴの i の点は、アイデアがひらめいた瞬間の電球です。</span></p>
     </div>
   </div>
 </section>
@@ -363,6 +365,49 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
   </div>
 </footer>
 
+<style>
+/* ===== 動き（スクロールで見せる演出）=====
+   ・上端の進み具合バー ・一画面目の見出しが1行ずつ登場＋道具が奥行きをもって動く（パララックス）
+   ・カードがふわっと順番に登場 ・ナビの現在地ハイライト（スクロールスパイ）
+   ・名前の由来：小窓から全面に広がる（マスク展開）＋読んだ所から文字が明るくなる（テキストハイライト）
+   ・お知らせ：線が伸びる縦タイムライン ・進み具合の輪がついたページトップボタン
+   JSが動かないときと「視差効果を減らす」設定のときは、すべて最初から表示された状態になります */
+.progress{position:fixed;inset:0 0 auto;height:3px;background:var(--yel);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:7;pointer-events:none}
+.hero h1 .ln,.hero .intro,.hero .intro2{display:inline-block;animation:up .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*110ms + 100ms)}
+.hero .intro{display:block;--i:4}.hero .intro2{display:flex;--i:5}
+@keyframes up{from{opacity:0;transform:translateY(.7em)}}
+.px{transform-box:fill-box;transform-origin:50% 50%;will-change:transform}
+.js .rv{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*90ms)}
+.js .rv.in{opacity:1;transform:none}
+.nav a{position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;border-radius:2px;background:var(--yel);transform:scaleX(0);transition:transform .35s ease}
+.nav a.on{opacity:1;color:var(--yel)}.nav a.on::after{transform:scaleX(1)}.nav a.on:hover{text-decoration:none}
+.js .about{clip-path:inset(0 calc(var(--m,0)*7%) round calc(var(--m,0)*40px))}
+.js .about .hl{background:linear-gradient(90deg,#fff 50%,rgba(255,255,255,.3) 50%) no-repeat;background-size:200% 100%;background-position:calc(100% - var(--h,0)*100%) 0;-webkit-background-clip:text;background-clip:text;color:transparent}
+.about .hl b{color:var(--yel)}
+.js .name span{transition:color .5s ease,text-shadow .5s ease;transition-delay:calc(var(--i)*180ms)}
+.js .about:not(.lit) .name span{color:#fff;text-shadow:none}
+.about.lit .name span{text-shadow:0 0 18px rgba(246,199,68,.55)}
+.tl{position:relative}
+.tl li{padding-inline-start:30px;position:relative}
+.tl::before,.tl::after{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:var(--line)}
+.tl::after{background:var(--yel);transform-origin:50% 0;transform:scaleY(var(--t,1))}
+.js .tl::after{transform:scaleY(var(--t,0))}
+.tl li::before{content:"";position:absolute;left:1px;top:24px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--yel);z-index:1;transition:background .4s ease,transform .4s ease}
+.js .tl li::before{border-color:var(--line)}
+.js .tl li.in::before{background:var(--yel);border-color:var(--yel);transform:scale(1.15)}
+.totop{position:fixed;right:max(2vw,14px);bottom:max(2vw,14px);width:56px;height:56px;border-radius:50%;background:var(--navy);box-shadow:0 8px 24px rgba(6,12,28,.3);z-index:6;display:grid;place-items:center;transition:opacity .35s ease,transform .35s ease}
+.totop svg{width:56px;height:56px}
+.totop .ring{stroke-dashoffset:calc(100 - var(--p,0)*100)}
+.js .totop:not(.show){opacity:0;transform:translateY(16px) scale(.8);pointer-events:none}
+.totop:hover{transform:translateY(-3px)}
+.totop:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.js .about{clip-path:none}.js .about .hl{background:none;color:inherit}.js .tl::after{transform:none}.px{transform:none!important}.progress{display:none}}
+</style>
+<a class="totop" href="#top" aria-label="ページの先頭へ戻る">
+  <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="25" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="3"/><circle class="ring" cx="28" cy="28" r="25" fill="none" stroke="#f6c744" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="100" transform="rotate(-90 28 28)"/><path d="M28 36V21M21 27l7-7 7 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+
 <script>
 {
   const b = document.getElementById('cp');
@@ -371,6 +416,64 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
     catch (e) { b.textContent = 'info@opengoodidea.com'; }
     setTimeout(() => { b.textContent = 'アドレスをコピー'; }, 2000);
   });
+}
+
+{
+  const root = document.documentElement;
+  root.classList.replace('nojs', 'js');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* 見えたら .in をつける（カード・見出し・お知らせ） */
+  document.querySelectorAll('.band:not(.hero) h2, .band:not(.hero):not(.about) .lead').forEach(el => el.classList.add('rv'));
+  document.querySelectorAll('.doors, .sgrid, .tgrid').forEach(g => [...g.children].forEach((c, i) => c.style.setProperty('--i', i % 4)));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('.rv, .tl li').forEach(el => io.observe(el));
+
+  /* ナビの現在地（スクロールスパイ） */
+  const links = [...document.querySelectorAll('.nav a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+
+  const about = document.getElementById('about');
+  const hls = about.querySelectorAll('.hl');
+  const tl = document.querySelector('.tl');
+  const pxs = [...document.querySelectorAll('.px')];
+  const top = document.querySelector('.totop');
+  const bar = document.querySelector('.progress');
+  const clamp = v => Math.min(1, Math.max(0, v));
+
+  let ticking = false;
+  function frame() {
+    ticking = false;
+    const y = scrollY, vh = innerHeight;
+    const p = clamp(y / (document.documentElement.scrollHeight - vh));
+    bar.style.setProperty('--p', p);
+    top.style.setProperty('--p', p);
+    top.classList.toggle('show', y > vh * 0.6);
+
+    let cur = -1;
+    secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top < vh * 0.4) cur = i; });
+    links.forEach((a, i) => a.classList.toggle('on', i === cur));
+
+    const ar = about.getBoundingClientRect();
+    about.classList.toggle('lit', ar.top < vh * 0.55);
+
+    if (calm.matches) return;
+    pxs.forEach(g => {
+      g.style.transform = `translateY(${y * g.dataset.y}px) rotate(${clamp(y / vh) * (g.dataset.r || 0)}deg)`;
+    });
+    about.style.setProperty('--m', 1 - clamp((vh - ar.top) / (vh * 0.6)));
+    hls.forEach(h => {
+      const r = h.getBoundingClientRect();
+      h.style.setProperty('--h', clamp((vh * 0.9 - r.top) / (vh * 0.35 + r.height)));
+    });
+    const tr = tl.getBoundingClientRect();
+    tl.style.setProperty('--t', clamp((vh * 0.75 - tr.top) / tr.height));
+  }
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
+  addEventListener('resize', frame);
+  frame();
 }
 </script>
 </body>
